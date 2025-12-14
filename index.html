@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dream Store</title>
+
+    <link rel="stylesheet" href="./CSS/all.min.css">
+    <link rel="stylesheet" href="./CSS/bootstrap.min.css">
+    <link rel="stylesheet" href="./CSS/style.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container">
+            <a onclick="initApp()" class="navbar-brand bg-primary px-3 rounded-pill text-white fw-bolder" href="#">Dream Store</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle fw-bolder  px-4 bg-primary rounded-pill text-white" href="#"
+                            role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Categories
+                        </a>
+                        <ul class="dropdown-menu">
+
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <h1 class="my-5 text-primary text-center fw-bold">Dream Store</h1>
+
+    <div class="my-3 w-50 mx-auto">
+        <input id="searchInput" type="text" class="form-control" placeholder="Search Product ...">
+    </div>
+
+    <div onclick="hideLayout()"
+        class="layoutBox d-none justify-content-center align-items-center position-fixed start-0 end-0 top-0 bottom-0 bg-black bg-opacity-50 z-1">
+        <div class="childBox w-md-50 position-relative px-4 d-flex justify-content-between align-items-center">
+            <i onclick="hideLayout()" class="fa-solid position-absolute fa-square-xmark fs-4 text-primary"></i>
+            <i onclick="navigateImages(-1)" class="fa-solid fa-arrow-left  fs-4 text-primary"></i>
+            <i onclick="navigateImages(1)" class="fa-solid fa-arrow-right fs-4 text-primary"></i>
+        </div>
+    </div>
+
+    <div class="container py-5">
+        <div class="row g-5">
+        </div>
+    </div>
+
+    <script src="JS/bootstrap.bundle.js"></script>
+    <script src="JS/main.js"></script>
+</body>
+
+</html>

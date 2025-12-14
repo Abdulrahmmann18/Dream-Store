@@ -1,0 +1,39 @@
+.childBox {
+    width: 90%;
+    height: 550px;
+    background-color: aliceblue;
+    /* background-image: url(../images/team-1.jpg); */
+    background-position: center;
+    background-size: cover;
+}
+
+.fa-square-xmark {
+    right: 10px;
+    top: 10px;
+}
+
+a,
+i,
+img {
+    cursor: pointer;
+}
+
+.h-small {
+    height: 1px;
+}
+
+/* md */
+@media screen and (min-width: 768px) {
+    .childBox {
+        width: 70%;
+        height: 600px;
+    }
+}
+
+/* lg */
+@media screen and (min-width: 992px) {
+    .childBox {
+        width: 55%;
+        height: 650px;
+    }
+}
